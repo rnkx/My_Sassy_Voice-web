@@ -68,7 +68,7 @@ class PlaylistViewModel extends ChangeNotifier {
       title: 'Original Rags',
       artist: 'Scott Joplin',
       audioPath: 'assets/audio/Original_Rags.mp3',
-      albumArt: 'assets/images/pineapple_rag.jpg',
+      albumArt: 'assets/images/pineapple_rag.png',
     ),
   ];
 
