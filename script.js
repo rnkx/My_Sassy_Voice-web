@@ -55,13 +55,13 @@ const playlists = {
       title: "Searchlight Rag",
       artist: "Scott Joplin",
       url: "assets/audio/Searchlight_Rag.mp3",
-      albumArt: "assets/images/searchlight_rag.png"
+      albumArt: "assets/images/maple_leaf_rag.png"
     },
     {
       title: "Original Rags",
       artist: "Scott Joplin",
       url: "assets/audio/Original_Rags.mp3",
-      albumArt: "assets/images/Original_Rags.jpg"
+      albumArt: "assets/images/pineapple_rag.png"
     }
   ]
 };
