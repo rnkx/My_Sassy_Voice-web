@@ -19,7 +19,38 @@ const playlists = {
       albumArt: "assets/images/Furusato.png"
     }
   ],
-
+  yiruma: [
+    {
+      title: "River Flows in You",
+      artist: "Yiruma",
+      url: "assets/audio/River_Flows_in_You.mp3",
+      albumArt: "assets/images/River_Flows_in_You.png"
+    },
+    {
+      title: "Kiss the Rain",
+      artist: "Yiruma",
+      url: "assets/audio/Kiss_the_Rain.mp3",
+      albumArt: "assets/images/Kiss_the_Rain.png"
+    },
+    {
+      title: "Maybe",
+      artist: "Yiruma",
+      url: "assets/audio/Maybe.mp3",
+      albumArt: "assets/images/Maybe.jpg"
+    },
+     {
+      title: "Do You",
+      artist: "Yiruma",
+      url: "assets/audio/Do_You.mp3",
+      albumArt: "assets/images/Do_You.jpg"
+    },
+    {
+      title: "When the Love Falls",
+      artist: "Yiruma",
+      url: "assets/audio/When_the_Love_Falls.mp3",
+      albumArt: "assets/images/When_the_Love_Falls.png"
+    }
+  ],
   scott: [
     {
       title: "The Entertainer",
@@ -68,6 +99,7 @@ const playlists = {
 
 const allSongs = [
   ...playlists.prayer,
+  ...playlists.yiruma,
   ...playlists.scott
 ];
 
@@ -142,10 +174,15 @@ function openPlaylist(playlistName) {
   $("playlistMenu").style.display = "none";
   $("playlistSongs").style.display = "block";
 
-  $("playlistTitle").textContent =
-    playlistName === "prayer"
-      ? "🙏 Prayer Playlist"
-      : "🎹 Scott Joplin Playlist";
+ if (playlistName === "prayer") {
+    $("playlistTitle").textContent = "🙏 Prayer Playlist";
+  } 
+  else if (playlistName === "yiruma") {
+    $("playlistTitle").textContent = "🎹 Yiruma Playlist";
+  } 
+  else if (playlistName === "scott") {
+    $("playlistTitle").textContent = "🎹 Scott Joplin Playlist";
+  }
 
   loadPlaylistSongs();
 }
