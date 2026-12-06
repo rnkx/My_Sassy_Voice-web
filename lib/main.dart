@@ -94,6 +94,19 @@ class PlaylistMenuScreen extends StatelessWidget {
           ),
           ListTile(
             leading: const Icon(Icons.piano, color: Colors.deepPurple),
+            title: const Text('Yiruma Playlist'),
+            subtitle: const Text('Yiruma Collection'),
+            onTap: () {
+              vm.selectPlaylist('Yiruma');
+
+              Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const PlaylistScreen()),
+              );
+            },
+          ),
+          ListTile(
+            leading: const Icon(Icons.piano, color: Colors.deepPurple),
             title: const Text('Scott Joplin Playlist'),
             subtitle: const Text('Scott Joplin Collection'),
             onTap: () {

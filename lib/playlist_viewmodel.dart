@@ -27,6 +27,39 @@ class PlaylistViewModel extends ChangeNotifier {
     ),
   ];
 
+  final List<Song> YirumaPlaylist = [
+    const Song(
+        title: "River Flows in You",
+        artist: "Yiruma",
+        audioPath: "assets/audio/River_Flows_in_You.mp3",
+        albumArt: "assets/images/River_Flows_in_You.png"
+    ),
+    const Song(
+        title: "Kiss the Rain",
+        artist: "Yiruma",
+        audioPath: "assets/audio/Kiss_the_Rain.mp3",
+        albumArt: "assets/images/Kiss_the_Rain.png"
+    ),
+    const Song(
+        title: "Maybe",
+        artist: "Yiruma",
+        audioPath: "assets/audio/Maybe.mp3",
+        albumArt: "assets/images/Maybe.jpg"
+    ),
+    const Song(
+        title: "Do You",
+        artist: "Yiruma",
+        audioPath: "assets/audio/Do_You.mp3",
+        albumArt: "assets/images/Do_You.jpg"
+    ),
+    const Song(
+        title: "When the Love Falls",
+        artist: "Yiruma",
+        audioPath: "assets/audio/When_the_Love_Falls.mp3",
+        albumArt: "assets/images/When_the_Love_Falls.png"
+    ),
+  ];
+
   final List<Song> scottPlaylist = [
     const Song(
       title: 'The Entertainer',
@@ -108,18 +141,38 @@ class PlaylistViewModel extends ChangeNotifier {
 
   List<Song> get allSongs => [
     ...prayerPlaylist,
+    ...YirumaPlaylist,
     ...scottPlaylist,
   ];
 
+
   List<Song> get currentPlaylistSongs {
-    return selectedPlaylist == 'prayer' ? prayerPlaylist : scottPlaylist;
+    switch (selectedPlaylist) {
+      case 'prayer':
+        return prayerPlaylist;
+      case 'Yiruma':
+        return YirumaPlaylist;
+      case 'scott_joplin':
+        return scottPlaylist;
+      default:
+        return scottPlaylist;
+    }
   }
 
+
+
   String get currentPlaylistTitle {
-    return selectedPlaylist == 'prayer'
-        ? '🙏 Prayer Playlist'
-        : '🎹 Scott Joplin Playlist';
+    if (selectedPlaylist == 'prayer') {
+      return '🙏 Prayer Playlist';
+    } else if (selectedPlaylist == 'Yiruma') {
+      return '🎹 Yiruma Playlist';
+    } else if (selectedPlaylist == 'scott') {
+      return '🎹 Scott Joplin Playlist';
+    } else {
+      return '🎵 Music Playlist';
+    }
   }
+
 
   Song? get currentSong {
     if (currentIndex < 0 || currentIndex >= activeSongs.length) {

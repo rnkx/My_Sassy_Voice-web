@@ -64,6 +64,11 @@ flutter:
     - assets/audio/Original_Rags.mp3
     - assets/audio/Amazing_Grace.mp3
     - assets/audio/Furusato.mp3
+    - assets/audio/Do_You.mp3
+    - assets/audio/Kiss_the_Rain.mp3
+    - assets/audio/Maybe.mp3
+    - assets/audio/River_Flows_in_You.mp3
+    - assets/audio/When_the_Love_Falls.mp3
     - assets/images/entertainer.png
     - assets/images/maple_leaf_rag.png
     - assets/images/easy_winners.png
@@ -73,6 +78,11 @@ flutter:
     - assets/images/Original_Rags.jpg
     - assets/images/Amazing_Grace.png
     - assets/images/Furusato.png
+    - assets/images/Do_You.jpg
+    - assets/images/Kiss_the_Rain.png
+    - assets/images/Maybe.jpg
+    - assets/images/River_Flows_in_You.png
+    - assets/images/When_the_Love_Falls.png
 
 
 
