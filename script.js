@@ -10,13 +10,15 @@ const playlists = {
       title: "Amazing Grace",
       artist: "Prayer",
       url: "assets/audio/Amazing_Grace.mp3",
-      albumArt: "assets/images/Amazing_Grace.png"
+      albumArt: "assets/images/Amazing_Grace.png",
+      lyrics: null
     },
     {
       title: "Furusato",
       artist: "Prayer",
       url: "assets/audio/Furusato.mp3",
-      albumArt: "assets/images/Furusato.png"
+      albumArt: "assets/images/Furusato.png",
+      lyrics: null
     }
   ],
   yiruma: [
@@ -24,31 +26,36 @@ const playlists = {
       title: "River Flows in You",
       artist: "Yiruma",
       url: "assets/audio/River_Flows_in_You.mp3",
-      albumArt: "assets/images/River_Flows_in_You.png"
+      albumArt: "assets/images/River_Flows_in_You.png",
+       lyrics: null
     },
     {
       title: "Kiss the Rain",
       artist: "Yiruma",
       url: "assets/audio/Kiss_the_Rain.mp3",
-      albumArt: "assets/images/Kiss_the_Rain.png"
+      albumArt: "assets/images/Kiss_the_Rain.png",
+       lyrics: null
     },
     {
       title: "Maybe",
       artist: "Yiruma",
       url: "assets/audio/Maybe.mp3",
-      albumArt: "assets/images/Maybe.jpg"
+      albumArt: "assets/images/Maybe.jpg",
+       lyrics: null
     },
      {
       title: "Do You",
       artist: "Yiruma",
       url: "assets/audio/Do_You.mp3",
-      albumArt: "assets/images/Do_You.jpg"
+      albumArt: "assets/images/Do_You.jpg",
+       lyrics: null
     },
     {
       title: "When the Love Falls",
       artist: "Yiruma",
       url: "assets/audio/When_the_Love_Falls.mp3",
-      albumArt: "assets/images/When_the_Love_Falls.png"
+      albumArt: "assets/images/When_the_Love_Falls.png",
+       lyrics: null
     }
   ],
   scott: [
@@ -56,51 +63,177 @@ const playlists = {
       title: "The Entertainer",
       artist: "Scott Joplin",
       url: "assets/audio/entertainer.mp3",
-      albumArt: "assets/images/entertainer.png"
+      albumArt: "assets/images/entertainer.png",
+       lyrics: null
     },
     {
       title: "Maple Leaf Rag",
       artist: "Scott Joplin",
       url: "assets/audio/maple_leaf_rag.mp3",
-      albumArt: "assets/images/maple_leaf_rag.png"
+      albumArt: "assets/images/maple_leaf_rag.png",
+       lyrics: null
     },
     {
       title: "The Easy Winners",
       artist: "Scott Joplin",
       url: "assets/audio/easy_winners.mp3",
-      albumArt: "assets/images/easy_winners.png"
+      albumArt: "assets/images/easy_winners.png",
+       lyrics: null
     },
     {
       title: "Pineapple Rag",
       artist: "Scott Joplin",
       url: "assets/audio/pineapple_rag.mp3",
-      albumArt: "assets/images/pineapple_rag.png"
+      albumArt: "assets/images/pineapple_rag.png",
+       lyrics: null
     },
     {
       title: "Elite Syncopations",
       artist: "Scott Joplin",
       url: "assets/audio/elite_syncopations.mp3",
-      albumArt: "assets/images/elite_syncopations.png"
+      albumArt: "assets/images/elite_syncopations.png",
+       lyrics: null
     },
     {
       title: "Searchlight Rag",
       artist: "Scott Joplin",
       url: "assets/audio/Searchlight_Rag.mp3",
-      albumArt: "assets/images/maple_leaf_rag.png"
+      albumArt: "assets/images/maple_leaf_rag.png",
+       lyrics: null
     },
     {
       title: "Original Rags",
       artist: "Scott Joplin",
       url: "assets/audio/Original_Rags.mp3",
-      albumArt: "assets/images/pineapple_rag.png"
+      albumArt: "assets/images/pineapple_rag.png",
+       lyrics: null
     }
-  ]
+  ],
+     xiangfei: [
+  {
+    title: "很久以前",
+    artist: "黃慧雯",
+    url: "assets/audio/很久以前.mp3",
+    albumArt: "assets/images/很久以前.png",
+    lyrics: `忘了是多久以前
+我们像这张泛黄照片
+你可知我的情 有点腼腆
+眼泪悄悄湿了双眼
+感情沉默的靠边
+爱可以相处得像睁眼
+从零到正在消失一瞬间
+也不过是一眨眼
+很久以前
+我们沿着
+同一条感情线
+说要走到海角天边
+去看一看有否风景叫永远
+很久以前
+我独自守住我们的房间
+感觉已经过了一光年
+你没有再出现
+我也断不了 对你的思念
+忘了是多久以前
+我们像这张泛黄照片
+你靠着我的肩 有点腼腆
+眼泪悄悄湿了双眼
+感情沉默的靠边
+爱可以像触电像睁眼
+从零到正在消失一瞬间
+也不过是一眨眼
+很久以前
+我们沿着同一条感情线
+说要走到海角天边
+去看一看有否风景叫永远
+很久以前
+我独自守住我们的房间
+感觉已经过了一光年
+你没有再出现
+我也断不了
+对你的思念
+世界失去了平衡点
+我的时间只剩下昨天
+一个个数不完的昨天
+很久以前
+我们沿着同一条感情线
+说要走到海角天边
+去看一看有否风景叫永远
+很久很久以前
+我独自守住我们的房间
+感觉已经过了一光年
+你没有再出现
+我也断不了对你的思念`
+  },
+ { title: "等待",
+    artist: "王熙強",
+    url: "assets/audio/等待.mp3",
+    albumArt: "assets/images/等待.png",
+    lyrics: `總在夜深的時候
+獨自想你的溫柔
+心裡有多么愛你
+卻又不曾說出口
+我努力暗示著你
+你卻又裝作不懂
+我對你的關心
+難道你從來都不懂
+想對你開口
+卻又怕你離開我
+請你教我教我該怎么做
+等待怎樣才等到你的愛
+告訴我怎么做怎么說了你才懂
+才能夠換來你的溫柔
+我怎樣才能握你的手
+告訴我怎么說怎么做了你才懂
+你才會了解我的感受
+總在夜深的時候
+獨自想你的溫柔
+心裡有多么愛你
+卻又不曾說出口
+我努力暗示著你
+你卻又裝作不懂
+我對你的關心
+難道你從來都不懂
+想對你開口
+卻又怕你離開我
+請你教我教我該怎么做
+愛愛請你給我你的愛
+怎么做怎么說
+怎樣才讓你感動
+才能讓你真正屬於我
+我決定不要再沉默
+你的笑你的美
+你的溫柔你的嘴
+不想失去才懂得後悔
+我永遠都不放棄
+我的心全都交給你
+這樣做到底是行還不行
+請你讓我更接近你
+愛愛請你給我你的愛
+怎么做怎么說
+怎樣才讓你感動
+才能讓你真正屬於我
+我決定不要再沉默
+你的笑你的美
+你的溫柔你的嘴
+不想失去才懂得後悔
+愛只想愛只想要讓你明白
+等待你的愛怎么你還沒回來
+說愛說了出口卻又害怕你離開
+你愛我請你也說出來
+愛只想愛只想要讓你明白
+等待你的愛怎么你還沒回來
+說愛說了出口卻又害怕你離開
+你愛我請你也說出來`
+  }
+
+]
 };
 
 const allSongs = [
   ...playlists.prayer,
   ...playlists.yiruma,
-  ...playlists.scott
+  ...playlists.scott,
+  ...playlists.xiangfei
 ];
 
 // ===============================
@@ -183,6 +316,9 @@ function openPlaylist(playlistName) {
   else if (playlistName === "scott") {
     $("playlistTitle").textContent = "🎹 Scott Joplin Playlist";
   }
+   else if (playlistName === "xiangfei") {
+    $("playlistTitle").textContent = "📺 想飞电视原声带";
+  }
 
   loadPlaylistSongs();
 }
@@ -217,6 +353,22 @@ function loadPlaylistSongs() {
 
     playlistBox.appendChild(songButton);
   });
+}
+
+// ===============================
+// LYRICS DISPLAY
+// ===============================
+
+function displayLyrics(song) {
+  const lyricsElement = $("lyrics");
+
+  if (!lyricsElement) return;
+
+  if (song.lyrics && song.lyrics.trim() !== "") {
+    lyricsElement.textContent = song.lyrics;
+  } else {
+    lyricsElement.textContent = "No lyrics available.";
+  }
 }
 
 // ===============================
@@ -344,23 +496,24 @@ function updatePlayerDisplay(song, playing) {
   $("title").textContent = song.title;
   $("artist").textContent = song.artist;
 
+  // Display lyrics for the selected song
+  displayLyrics(song);
+
   $("playBtn").textContent = playing ? "⏸" : "▶";
   $("miniPlayBtn").textContent = playing ? "⏸" : "▶";
 }
 
 function showNoSongSelected() {
-  $("albumArt").src = "";
-  $("albumArt").alt = "";
   $("albumArt").style.display = "none";
-
   $("title").textContent = "No song selected";
-  $("artist").textContent = "";
+  $("artist").textContent = "Select a song to start listening";
 
+  // Display default lyrics message
+  $("lyrics").textContent = "No lyrics available.";
+
+  $("currentTime").textContent = "0:00";
+  $("duration").textContent = "0:00";
   $("progress").value = 0;
-  $("progress").max = 0;
-
-  $("currentTime").textContent = "00:00";
-  $("duration").textContent = "00:00";
 
   $("playBtn").textContent = "▶";
   $("miniPlayBtn").textContent = "▶";
